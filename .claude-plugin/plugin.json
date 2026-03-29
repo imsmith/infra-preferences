@@ -1,0 +1,9 @@
+{
+  "name": "infra-preferences",
+  "version": "0.1.0",
+  "description": "Infrastructure tool preferences and best practices for Podman, CoreDNS, Caddy, wireguard, and eBPF monitoring",
+  "author": {
+    "name": "imsmith"
+  },
+  "license": "MIT"
+}
